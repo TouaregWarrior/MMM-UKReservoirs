@@ -6,8 +6,6 @@ A [MagicMirror²](https://magicmirror.builders/) module by TouaregWarrior showin
 
 ![MMM-UKReservoirs default display](MMM-UKReservoirs.png)
 
-The seven default rows use supplier reports retrieved on 16 December 2026. Yorkshire reports by month. The other rows show the day and month.
-
 ## Features
 
 - Choose and order 15 sites, groups and regional totals.
@@ -46,7 +44,6 @@ Add the module object to the existing modules array in `config/config.js`.
   header: "UK Reservoirs",
   config: {}
 },
-
 ```
 
 ### Full configuration example
