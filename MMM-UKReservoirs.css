@@ -1,0 +1,11 @@
+.MMM-UKReservoirs header { text-align:left; }
+.ukr-panel { max-width:100%; container-type:inline-size; text-align:left; font-weight:300; font-variant-numeric:tabular-nums; line-height:1.55; }
+.ukr-row { display:grid; grid-template-columns:43% 17% 20% 20%; align-items:baseline; font-size:min(1em,4.1cqw); padding:3px 0; }
+.ukr-row > :nth-child(n+2) { text-align:right; }
+.ukr-row > :first-child { overflow-wrap:anywhere; }
+.ukr-head,.ukr-note { font-size:min(.78em,3.7cqw); color:#999; }
+.ukr-head { border-bottom:1px solid #444; margin-bottom:3px; }
+.ukr-date,.ukr-missing { color:#aaa; font-size:.87em; }
+.ukr-missing { grid-column:2/-1; }
+.ukr-track { grid-column:1/-1; height:2px; background:#292929; margin:3px 0; }
+.ukr-track div { height:100%; }

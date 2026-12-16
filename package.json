@@ -1,0 +1,25 @@
+{
+  "name": "mmm-ukreservoirs",
+  "version": "0.1.0",
+  "description": "Selected UK reservoir storage levels and annual comparisons for MagicMirror\u00b2.",
+  "main": "MMM-UKReservoirs.js",
+  "author": "TouaregWarrior",
+  "license": "MIT",
+  "keywords": [
+    "magicmirror",
+    "reservoirs",
+    "water",
+    "storage",
+    "uk"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-UKReservoirs.git"
+  }
+}
