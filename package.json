@@ -1,12 +1,12 @@
 {
   "name": "mmm-ukreservoirs",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Selected UK reservoir storage levels and annual comparisons for MagicMirror\u00b2.",
+  "type": "commonjs",
   "main": "MMM-UKReservoirs.js",
   "author": "TouaregWarrior",
   "license": "MIT",
   "keywords": [
-    "magicmirror",
     "reservoirs",
     "water",
     "storage",
