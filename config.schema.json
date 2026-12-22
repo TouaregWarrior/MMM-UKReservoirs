@@ -1,0 +1,123 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MMM-UKReservoirs",
+  "description": "Options inside the MagicMirror² module config object.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "width": {
+      "type": "string",
+      "description": "Panel width as a CSS value, for example 450px or 100%.",
+      "default": "450px",
+      "pattern": "\\S"
+    },
+    "updateInterval": {
+      "type": "integer",
+      "description": "Milliseconds between data requests. Minimum 15 minutes.",
+      "default": 21600000,
+      "minimum": 900000
+    },
+    "showUpdateTime": {
+      "type": "boolean",
+      "description": "Show the last successful refresh time beside the title.",
+      "default": true
+    },
+    "useColour": {
+      "type": "boolean",
+      "description": "Colour storage percentages and bars by level.",
+      "default": true
+    },
+    "showBars": {
+      "type": "boolean",
+      "description": "Show a capacity bar below each row.",
+      "default": true
+    },
+    "displayMode": {
+      "type": "string",
+      "description": "Choose regional totals, sites and groups, or both.",
+      "default": "mixed",
+      "enum": [
+        "regional",
+        "individual",
+        "mixed"
+      ]
+    },
+    "maxRows": {
+      "type": "integer",
+      "description": "Maximum locations on each page.",
+      "default": 6,
+      "minimum": 1
+    },
+    "rotateInterval": {
+      "type": "integer",
+      "description": "Milliseconds per page. Set to zero to stop rotation or use at least 3000.",
+      "default": 15000,
+      "anyOf": [
+        {
+          "const": 0
+        },
+        {
+          "minimum": 3000
+        }
+      ]
+    },
+    "locations": {
+      "type": "array",
+      "description": "Location names in display order. Leave empty to show all locations in the selected mode.",
+      "default": [],
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "Yorkshire",
+          "North West",
+          "South West",
+          "Severn Trent",
+          "Bristol",
+          "London",
+          "Carlisle",
+          "Haweswater & Thirlmere",
+          "Pennine Sources",
+          "Dee & Vyrnwy",
+          "Roadford",
+          "Colliford",
+          "Wimbleball",
+          "Stithians",
+          "Burrator",
+          "Tottiford",
+          "Drift",
+          "Venford",
+          "Ogston",
+          "Tittesworth",
+          "Elan Valley",
+          "Draycote",
+          "Derwent Valley",
+          "Howden",
+          "Derwent",
+          "Ladybower",
+          "Carsington",
+          "Dove",
+          "Foremark",
+          "Staunton",
+          "Charnwood",
+          "Swithland",
+          "Cropston",
+          "Bartley / Frankley",
+          "Whitacre Combined",
+          "Clywedog",
+          "Cheddar",
+          "Chew Valley Lake",
+          "Blagdon Lake",
+          "West London",
+          "Lee Valley",
+          "Farmoor",
+          "Ardingly",
+          "Arlington",
+          "Northumberland",
+          "Weardale",
+          "Teesdale"
+        ]
+      }
+    }
+  }
+}
